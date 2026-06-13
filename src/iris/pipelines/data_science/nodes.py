@@ -3,6 +3,7 @@ just for illustrating basic Kedro features.
 
 Delete this when you start working on your own Kedro project.
 """
+
 import logging
 from typing import Any
 

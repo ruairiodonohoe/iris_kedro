@@ -46,6 +46,14 @@ example_iris_data:
   type: pandas.CSVDataset
   filepath: data/01_raw/iris.csv
 
+example_model:
+  type: pickle.PickleDataset
+  filepath: data/06_models/example_model.pkl
+  
 "{base_dataset}":
   type: pandas.CSVDataset
-  filepath: data/02_intermediate/{base_dataset}.csv
+  filepath: data/02_intermediate/{base_dataset}.parquet
+
+example_predictions:
+  type: pickle.PickleDataset
+  filepath: data/07_model_output/example_predictions.pkl

@@ -14,9 +14,9 @@ project_path = Path.cwd()
 package_name = "iris"
 conf_source = "" or Path.cwd() / "conf"
 
-DOCKER_IMAGE = "ruairiodonohoe/spaceflights:latest"
+DOCKER_IMAGE = "ruairiodonohoe/iris:latest"
 mount = Mount(
-    source="/home/ruairi/Documents/data",  # The full path on your laptop
+    source="/home/ruairi/Documents/data/iris",  # The full path on your laptop
     target="/home/kedro_docker/data",  # The path inside the container
     type="bind",
 )
